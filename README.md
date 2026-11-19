@@ -1,6 +1,6 @@
 ### 
 
-Hi, my name is David and I currently work as a Developer at [Seyfor (formerly Solitea) Byznys](https://www.byznys.eu/en/) and I'm also partially freelancing.
+Hi, my name is David and I currently work as a SW Developer & DevOps at [Seyfor (formerly Solitea) Byznys](https://www.byznys.eu/en/) and I'm also partially freelancing.
 
 I was previously working as a Full-stack developer at [BOOTIQ.io](https://www.bootiq.io/en).
 
